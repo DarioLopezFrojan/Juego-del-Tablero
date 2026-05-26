@@ -1,7 +1,6 @@
 # Juego del Tablero (16x8)
 
-Este es un proyecto académico desarrollado en C++ mientras cursaba la asignatura **Programación I**
-Es simplemente un juego sencillo creado con el fin de moverse por un tablero
+Este es un proyecto académico desarrollado en C++ mientras cursaba la asignatura **Programación I**. Es simplemente un juego sencillo creado con el fin de moverse por un tablero
 
 ## 🚀 Cómo compilar y ejecutar
 
